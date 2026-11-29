@@ -34,7 +34,9 @@ foreach ($target in $found) {
     $hourly = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) -RepetitionInterval (New-TimeSpan -Hours 1)
     $logon = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"
     $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Minutes 5)
-    Register-ScheduledTask -TaskName $name -Action $action -Trigger $hourly, $logon -Settings $settings -Description 'Keeps the Steward Price Agent Chrome extension up to date from davidbencohen-hue.github.io/steward.' -Force | Out-Null
+    $about = 'Keeps the Steward Price Agent Chrome extension up to date from davidbencohen-hue.github.io/steward.'
+    try { Register-ScheduledTask -TaskName $name -Action $action -Trigger $hourly, $logon -Settings $settings -Description $about -Force | Out-Null }
+    catch { Register-ScheduledTask -TaskName $name -Action $action -Trigger $hourly -Settings $settings -Description $about -Force | Out-Null }
     Start-ScheduledTask -TaskName $name
     $i++
 }
