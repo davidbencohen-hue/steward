@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Price Agent: Chrome Web Store kit</title><style>
+body{font:16px/1.5 "Segoe UI",system-ui,sans-serif;max-width:820px;margin:30px auto;padding:0 20px;color:#1d1d1f}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:30px 0 8px;padding-top:14px;border-top:1px solid #e5e5ea}
+.f{margin:10px 0 14px}.f b{display:block;font-size:14px;color:#6e6e73;margin-bottom:4px}
+.box{position:relative;background:#f5f5f7;border-radius:8px;padding:10px 82px 10px 12px;white-space:pre-wrap;font-size:14.5px}
+button{position:absolute;top:8px;right:8px;font:600 13px system-ui;border:0;border-radius:6px;background:#2f7d5b;color:#fff;padding:6px 10px;cursor:pointer}
+a.dl{display:inline-block;margin:4px 8px 4px 0;padding:7px 12px;border-radius:8px;background:#2f7d5b;color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+ol li{margin:4px 0}.note{color:#6e6e73;font-size:14px}
+</style></head><body>
+<h1>Steward Price Agent: Chrome Web Store kit</h1>
+<p class="note">Everything to paste into the Chrome Web Store dashboard, in order. Each box has a Copy button.</p>
+
+<h2>1. Download the files</h2>
+<a class="dl" href="steward-price-agent-1.2.0.zip" download>Extension zip</a>
+<a class="dl" href="shot1.png" download>Screenshot 1</a>
+<a class="dl" href="shot2.png" download>Screenshot 2</a>
+<a class="dl" href="tile.png" download>Small promo tile</a>
+<a class="dl" href="icon128.png" download>Icon 128</a>
+
+<h2>2. Register (one time)</h2>
+<ol><li>Accept the developer agreement and pay the $5 fee.</li>
+<li>Account tab: publisher name <b>Steward</b>, your contact email, and verify the email.</li></ol>
+
+<h2>3. New item</h2>
+<ol><li>Click <b>New item</b> and upload the extension zip.</li></ol>
+
+<h2>4. Store listing tab</h2>
+<div class="f"><b>Description</b><div class="box">Steward Price Agent is the free companion to Steward: Family Assistant for iPhone.
+
+Add the things your family buys every week to Prices in Steward (flossers, almond milk, blueberries, foil) and this extension finds them at H-E-B, Target, Walmart, Amazon and Whole Foods, in your own Chrome, signed in as you. The prices go straight back to Steward on your iPhone, so you see the same product at every store and the best value per ounce or pound.
+
+• Works for exact products and plain items like blueberries or Honeycrisp apples
+• Compares the same product at every store, not look-alikes
+• Runs in the background in a small window; you can watch it work if you like
+• Pair once with a code from Steward › Settings › Price Hunt
+
+Private by design: messages between your iPhone and your computer are encrypted with a key only those two share. They pass through a public relay that can't read them. Steward has no server and no account, and its maker never sees what you look up.</div></div>
+<div class="f"><b>Category</b><div class="box">Shopping</div></div>
+<div class="f"><b>Language</b><div class="box">English (United States)</div></div>
+<div class="f"><b>Graphic assets</b><div class="box">Store icon: icon128.png · Screenshots: shot1.png, shot2.png · Small promo tile: tile.png</div></div>
+<div class="f"><b>Official URL</b><div class="box">None</div></div>
+<div class="f"><b>Homepage URL</b><div class="box">https://davidbencohen-hue.github.io/steward/support.html</div></div>
+<div class="f"><b>Support URL</b><div class="box">https://davidbencohen-hue.github.io/steward/support.html</div></div>
+
+<h2>5. Privacy practices tab</h2>
+<div class="f"><b>Single purpose</b><div class="box">Looks up the prices of the items in the user's Steward iPhone app at the grocery stores the user chooses, in the user's own browser, and sends the prices back to the user's iPhone.</div></div>
+<div class="f"><b>storage justification</b><div class="box">Keeps the pairing key shared with the user's iPhone, the computer's name, the stores the user chose and a short log of recent searches.</div></div>
+<div class="f"><b>alarms justification</b><div class="box">Wakes the extension every few minutes to check the encrypted relay for new price requests from the user's iPhone and to recheck saved items.</div></div>
+<div class="f"><b>scripting justification</b><div class="box">Reads product names, sizes, prices and links from the store search and product pages it opens, so the prices can be sent to the user's iPhone.</div></div>
+<div class="f"><b>offscreen justification</b><div class="box">Keeps one connection open to the relay so requests from the user's iPhone arrive right away, which a service worker alone can't hold.</div></div>
+<div class="f"><b>Host permission justification</b><div class="box">heb.com, target.com, walmart.com and amazon.com: opens those stores' search and product pages in the background to read prices for the user's items. ntfy.sh: the relay that carries the encrypted messages between the extension and the user's iPhone.</div></div>
+<div class="f"><b>Are you using remote code?</b><div class="box">No, I am not using remote code.</div></div>
+<div class="f"><b>Data usage: check these</b><div class="box">Website content (prices, product names and links read from the store pages)</div></div>
+<div class="f"><b>Data usage: certify all three</b><div class="box">I do not sell or transfer user data to third parties, outside of the approved use cases.
+I do not use or transfer user data for purposes that are unrelated to my item's single purpose.
+I do not use or transfer user data to determine creditworthiness or for lending purposes.</div></div>
+<div class="f"><b>Privacy policy URL</b><div class="box">https://davidbencohen-hue.github.io/steward/privacy.html</div></div>
+
+<h2>6. Distribution tab</h2>
+<div class="f"><b>Visibility</b><div class="box">Unlisted</div></div>
+<div class="f"><b>Regions</b><div class="box">All regions</div></div>
+<div class="f"><b>Payments</b><div class="box">Free of charge</div></div>
+
+<h2>7. Submit</h2>
+<ol><li>Click <b>Submit for review</b>. Leave "Publish automatically after review" on.</li>
+<li>Copy the item ID (32 letters, in the address bar) and send it to Claude.</li></ol>
+
+<script>
+document.querySelectorAll('.box').forEach(b=>{const t=b.innerText;const btn=document.createElement('button');btn.textContent='Copy';
+btn.onclick=()=>navigator.clipboard.writeText(t).then(()=>{btn.textContent='Copied';setTimeout(()=>btn.textContent='Copy',1200)});b.appendChild(btn)});
+</script></body></html>
