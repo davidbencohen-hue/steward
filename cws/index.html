@@ -46,7 +46,7 @@ Private by design: messages between your iPhone and your computer are encrypted 
 <h2>5. Privacy practices tab</h2>
 <div class="f"><b>Single purpose</b><div class="box">Looks up the prices of the items in the user's Steward iPhone app at the grocery stores the user chooses, in the user's own browser, and sends the prices back to the user's iPhone.</div></div>
 <div class="f"><b>storage justification</b><div class="box">Keeps the pairing key shared with the user's iPhone, the computer's name, the stores the user chose and a short log of recent searches.</div></div>
-<div class="f"><b>alarms justification</b><div class="box">Wakes the extension every few minutes to check the encrypted relay for new price requests from the user's iPhone and to recheck saved items.</div></div>
+<div class="f"><b>alarms justification</b><div class="box">Wakes the extension every minute to keep its connection to the encrypted relay open and to pick up any price requests from the user's iPhone that it missed.</div></div>
 <div class="f"><b>scripting justification</b><div class="box">Reads product names, sizes, prices and links from the store search and product pages it opens, so the prices can be sent to the user's iPhone.</div></div>
 <div class="f"><b>offscreen justification</b><div class="box">Keeps one connection open to the relay so requests from the user's iPhone arrive right away, which a service worker alone can't hold.</div></div>
 <div class="f"><b>Host permission justification</b><div class="box">heb.com, target.com, walmart.com and amazon.com: opens those stores' search and product pages in the background to read prices for the user's items. ntfy.sh: the relay that carries the encrypted messages between the extension and the user's iPhone.</div></div>
