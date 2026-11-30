@@ -9,7 +9,7 @@ param([Parameter(Mandatory = $true)][string]$Target)
 $ErrorActionPreference = 'Stop'
 $source = 'https://davidbencohen-hue.github.io/steward/price-agent.zip'
 $allowedPermissions = @('storage', 'alarms', 'scripting', 'offscreen', 'tabs')
-$allowedSites = @('https://ntfy.sh/*', 'https://www.heb.com/*', 'https://www.target.com/*', 'https://www.walmart.com/*', 'https://www.amazon.com/*')
+$allowedSites = @('https://ntfy.sh/*', 'https://www.heb.com/*', 'https://www.target.com/*', 'https://www.walmart.com/*', 'https://www.amazon.com/*', 'https://www.costco.com/*')
 $home_ = Join-Path $env:LOCALAPPDATA 'StewardPriceAgent'
 $logFile = Join-Path $home_ 'update.log'
 New-Item -ItemType Directory -Force $home_ | Out-Null
